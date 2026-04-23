@@ -1,0 +1,19 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+</head>
+<body>
+  <h1>Hello World</h1>
+  <p>This is my first website.</p>
+</body>
+</html>
+<style>
+  body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+  }
+</style>
+<button onclick="alert('You clicked me!')">Click me</button>
